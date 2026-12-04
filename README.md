@@ -2,16 +2,7 @@
 ResumePro – A modern, responsive, ATS-friendly resume builder built with HTML, CSS, and JavaScript. Create, customize, preview, and export professional resumes with ease.
 
 <a href="https://resume-pro-plum.vercel.app/">
-  <button type="button" style="display: inline-block;
-    padding: 10px 22px;
-    background: linear-gradient(135deg, #6366f1, #ec4899);
-    color: #ffffff;
-    text-decoration: none;
-    font-family: sans-serif;
-    font-weight: 600;
-    font-size: 15px;
-    border-radius: 8px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;">Get Started</button>
+  <button type="button">Get Started</button>
 </a>
 
 
