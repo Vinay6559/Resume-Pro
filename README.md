@@ -79,7 +79,7 @@ Resume Pro V6
 
 **Vinay Addagatla**
 
-- GitHub: [Vinay6559](https://github.com/YOUR-USERNAME)
+- GitHub: [Vinay6559](https://github.com/Vinay6559)
 - LinkedIn: [Vinay Addagatla](https://www.linkedin.com/in/vinay-addagatla/)
 
 **Resume Pro – Your career deserves a professional introduction.**
