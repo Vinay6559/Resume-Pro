@@ -37,7 +37,14 @@ Built entirely using **HTML, CSS, and JavaScript**, Resume Pro provides an easy-
 ## 📂 Project Structure
 
 ```text
+<<<<<<< HEAD
 Front-End
+=======
+Resume Pro V6
+├── .vscode
+│   └── settings.json
+└── Front-End
+>>>>>>> 61cc45c (Upgrade project structure to Resume Pro)
 |   ├── index.html          
 |   ├── Icons
 |   ├── Logos
